@@ -17,7 +17,7 @@ function setup() {
   bob = createVector();
   slider = createSlider(0, 900);
   slider.position(10, 10);
-  slider.size(80);
+  slider.size(220);
 }
 
 function draw() {
